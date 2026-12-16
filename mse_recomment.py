@@ -23,7 +23,7 @@ def calculate_elbow_point(points):
     return points[elbow_index]
 
 # 1. โหลดข้อมูล
-df = pd.read_csv(r'D:\Python\Linear\Pixel Art Data\images\pixel_summary.csv')
+df = pd.read_csv("model/pixel_summary.csv")
 
 # 2. เตรียมเก็บผลลัพธ์
 recommendations = []
