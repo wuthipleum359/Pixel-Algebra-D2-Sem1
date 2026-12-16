@@ -3,7 +3,7 @@ import numpy as np
 from PIL import Image
 import csv
 
-data_folder = "D:\Python\Linear\Pixel Art Data\images"
+data_folder = "images"
 summary_file = os.path.join(data_folder, "pixel_summary.csv")
 
 if not os.path.exists(summary_file):
@@ -56,8 +56,8 @@ def pixel_art(img, scale=0.1, k=16):
     pixel_art_img = pil_img.resize((w, h), Image.NEAREST)
     return np.array(pixel_art_img)
 
-input_folder = r"D:\Python\Linear\Pixel Art Data\images\new_project"
-output_folder = r"D:\Python\Linear\Pixel Art Data\images\environment\environment_out"
+input_folder = "images/input"
+output_folder = "images/output"
 category = "environment"
 
 os.makedirs(output_folder, exist_ok=True)
@@ -119,13 +119,6 @@ for filename in os.listdir(input_folder):
         print(f" {filename}: mse={best_distance:.4f}, scale={scale:.2f}, k={k}")
     else:
         print(f" {filename}: ไม่สามารถถึง threshold ที่กำหนดได้")
-
-
-# ---------------- Main ----------------
-# D:\Python\Linear\Pixel Art Data\images\plants\plants_out
-# 
-# "D:\Python\Linear\Pixel Art Data\images\people\people_out"
-# 
 # D:\Python\Linear\Pixel Art Data\images\food\food_out
 # 
 # D:\Python\Linear\Pixel Art Data\images\environment\environment_out
