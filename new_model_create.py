@@ -15,7 +15,7 @@ if not os.path.exists(output_folder):
 # --- Step 1: โหลดและเตรียมข้อมูล ---
 print("\n--- Step 1: กำลังโหลดและเตรียมข้อมูล ---")
 try:
-    df_original = pd.read_csv(r'D:\Python\Linear\Pixel Art Data\images\pixel_summary.csv')
+    df_original = pd.read_csv("model/pixel_summary.csv")
     print(f"โหลดข้อมูลสำเร็จ! จำนวน {df_original.shape[0]} แถว")
 except FileNotFoundError:
     print("Error: ไม่พบไฟล์ 'pixel_summary.csv'")
