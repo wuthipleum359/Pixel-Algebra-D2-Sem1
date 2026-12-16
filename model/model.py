@@ -58,10 +58,10 @@ def get_pixel_art_from_mse(image_path, category, desired_mse):
     """
     # --- 1. โหลดโมเดลที่เทรนไว้ ---
     try:
-        model = joblib.load(r"C:\Pleum101\Linear Algebra\model\scale_predictor_model.pkl")
+        model = joblib.load("model/scale_predictor_model.pkl")
         # *** Best Practice: โหลดลิสต์ของ feature columns ที่ใช้ตอนเทรนมาด้วย
         # เพื่อป้องกันความผิดพลาดเรื่องลำดับของคอลัมน์
-        feature_columns = joblib.load(r"C:\Pleum101\Linear Algebra\model\feature_columns.pkl")
+        feature_columns = joblib.load("model/feature_columns.pkl")
     except FileNotFoundError:
         print("Error: ไม่พบไฟล์โมเดล 'scale_predictor_model.pkl' หรือ 'feature_columns.pkl'")
         print("กรุณารันสคริปต์สำหรับเทรนโมเดลก่อน")
@@ -114,7 +114,7 @@ def get_pixel_art_from_mse(image_path, category, desired_mse):
 # ===================================================================
 if __name__ == "__main__":
     # -- ตั้งค่าสำหรับภาพใหม่ที่คุณต้องการ --
-    NEW_IMAGE_PATH = r"C:\Users\wuthi\Downloads\michael-sum-LEpfefQf4rU-unsplash.webp" # <--- แก้ไข path รูปภาพของคุณ
+    NEW_IMAGE_PATH = "path/to/your/image.jpg" # <--- แก้ไข path รูปภาพของคุณ
     IMAGE_CATEGORY = "people"                               # <--- แก้ไขประเภทของภาพ
     DESIRED_MSE = 2000.0                                     # <--- กำหนด MSE ที่คุณต้องการ
 
