@@ -119,8 +119,3 @@ for filename in os.listdir(input_folder):
         print(f" {filename}: mse={best_distance:.4f}, scale={scale:.2f}, k={k}")
     else:
         print(f" {filename}: ไม่สามารถถึง threshold ที่กำหนดได้")
-# D:\Python\Linear\Pixel Art Data\images\food\food_out
-# 
-# D:\Python\Linear\Pixel Art Data\images\environment\environment_out
-# 
-# D:\Python\Linear\Pixel Art Data\images\buildings\buildings_out
